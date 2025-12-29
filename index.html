@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>Product List With Cart</title>
+</head>
+<body>
+  <main class="main">
+    <!-- Products -->
+    <section class="products">
+      <h1 class="primary-header">Desserts</h1>
+      <div class="grid-wrap">
+        
+        <!-- Product 1 -->
+       <article class="grid-item">
+  <figure class="image-container">
+    <picture>
+        <source media="(min-width: 900px)" srcset="assets/images/image-waffle-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-waffle-tablet.jpg">
+    <img src="assets/images/image-waffle-desktop.jpg" alt="Waffle with Berries">
+    </picture>
+
+    <!-- Add to Cart button -->
+    <button class="cart-button">
+      <img src="assets/images/icon-add-to-cart.svg" alt="">
+      Add to Cart
+    </button>
+
+    <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+  </figure>
+
+  <div class="item-category">Waffle</div>
+  <h3 class="item-name">Waffle with Berries</h3>
+  <div class="item-price">$6.50</div>
+</article>
+
+
+        <!-- Product 2 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                      <source media="(min-width: 900px)" srcset="assets/images/image-creme-brulee-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-creme-brulee-tablet.jpg">
+            <img src="assets/images/image-creme-brulee-desktop.jpg" alt="Vanilla Bean Crème Brûlée">
+            </picture>
+
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Crème Brûlée</div>
+          <h3 class="item-name">Vanilla Bean Crème Brûlée</h3>
+          <div class="item-price">$7.00</div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-macaron-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-macaron-tablet.jpg">
+            <img src="assets/images/image-macaron-desktop.jpg" alt="Macaron Mix of Five">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Macaron</div>
+          <h3 class="item-name">Macaron Mix of Five</h3>
+          <div class="item-price">$8.00</div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-tiramisu-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-tiramisu-tablet.jpg">
+            <img src="assets/images/image-tiramisu-desktop.jpg" alt="Classic Tiramisu">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Tiramisu</div>
+          <h3 class="item-name">Classic Tiramisu</h3>
+          <div class="item-price">$5.50</div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-baklava-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-baklava-tablet.jpg">
+            <img src="assets/images/image-baklava-desktop.jpg" alt="Pistachio Baklava">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Baklava</div>
+          <h3 class="item-name">Pistachio Baklava</h3>
+          <div class="item-price">$4.00</div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-meringue-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-meringue-tablet.jpg">
+            <img src="assets/images/image-meringue-desktop.jpg" alt="Lemon Meringue Pie">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Pie</div>
+          <h3 class="item-name">Lemon Meringue Pie</h3>
+          <div class="item-price">$5.00</div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-cake-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-cake-tablet.jpg">
+            <img src="assets/images/image-cake-desktop.jpg" alt="Red Velvet Cake">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Cake</div>
+          <h3 class="item-name">Red Velvet Cake</h3>
+          <div class="item-price">$4.50</div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-brownie-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-brownie-tablet.jpg">
+
+            <img src="assets/images/image-brownie-desktop.jpg" alt="Salted Caramel Brownie">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Brownie</div>
+          <h3 class="item-name">Salted Caramel Brownie</h3>
+          <div class="item-price">$5.50</div>
+        </article>
+
+        <!-- Product 9 -->
+        <article class="grid-item">
+          <figure class="image-container">
+            <picture>
+                <source media="(min-width: 900px)" srcset="assets/images/image-panna-cotta-desktop.jpg">
+      <source media="(min-width: 600px)" srcset="assets/images/image-panna-cotta-tablet.jpg">
+            <img src="assets/images/image-panna-cotta-desktop.jpg" alt="Vanilla Panna Cotta">
+            </picture>
+          
+          <button class="cart-button">
+            <img src="assets/images/icon-add-to-cart.svg" alt="">
+            Add to Cart
+          </button>
+
+           <!-- Quantity Selector (hidden by default) -->
+    <div class="quantity-selector" style="display: none;">
+      <button class="decrease">-</button>
+      <span class="quantity">1</span>
+      <button class="increase">+</button>
+    </div>
+          </figure>
+
+          <div class="item-category">Panna Cotta</div>
+          <h3 class="item-name">Vanilla Panna Cotta</h3>
+          <div class="item-price">$6.50</div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sidebar Cart -->
+    <aside class="sidebar">
+      <h2 class="secondary-header">Your Cart (0)</h2>
+
+      <div id="cartItems">
+      <div class="cart-empty">
+        <img src="assets/images/illustration-empty-cart.svg" alt="Empty Cart">
+        <p>Your added items will appear here</p>
+      </div>
+      </div>
+      <button class="confirm-order-btn" id="confirmOrderBtn">Confirm Order</button>
+
+    </aside>
+
+     <!-- Confirm Order Modal -->
+<div class="confirm-modal" id="confirmModal">
+  <div class="confirm-content">
+    <img src="assets/images/icon-order-confirmed.svg" alt="Order Confirmed" class="confirm-icon">
+    <h2 class="confirm-title">Order Confirmed</h2>
+    <p class="confirm-subtitle">We hope you enjoy your food!</p>
+
+    <div class="confirm-items" id="confirmItems">
+      <!-- Ordered items will be injected here -->
+    </div>
+
+    <div class="confirm-total">
+      <span>Order Total</span>
+      <span id="confirmTotal">$0.00</span>
+    </div>
+
+    <button class="new-order-btn" id="newOrderBtn">Start New Order</button>
+  </div>
+</div>
+
+
+  </main>
+
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const productCards = document.querySelectorAll(".grid-item");
+  const cartContainer = document.getElementById("cartItems");
+  const cartCountEl = document.querySelector(".secondary-header");
+  const confirmOrderBtn = document.getElementById("confirmOrderBtn");
+  const confirmModal = document.getElementById("confirmModal");
+  const confirmItems = document.getElementById("confirmItems");
+  const confirmTotal = document.getElementById("confirmTotal");
+  const newOrderBtn = document.getElementById("newOrderBtn");
+
+  let cart = [];
+
+  // Render Cart Function
+  function renderCart() {
+    cartContainer.innerHTML = "";
+
+    if (cart.length === 0) {
+      cartContainer.innerHTML = `
+        <div class="cart-empty">
+          <img src="assets/images/illustration-empty-cart.svg" alt="Empty Cart">
+          <p>Your added items will appear here</p>
+        </div>
+      `;
+      cartCountEl.textContent = "Your Cart (0)";
+      return;
+    }
+
+    let total = 0;
+    cart.forEach(item => {
+      total += item.price * item.quantity;
+      const div = document.createElement("div");
+      div.classList.add("cart-item");
+      div.innerHTML = `
+        <div class="cart-item-details">
+          <span class="cart-item-name">${item.name}</span>
+          <span class="cart-item-quantity-price">${item.quantity} × $${item.price.toFixed(2)}</span>
+        </div>
+        <button class="remove-item" data-name="${item.name}">x</button>
+      `;
+      cartContainer.appendChild(div);
+    });
+
+    // Update count
+    const totalItems = cart.reduce((sum, i) => sum + i.quantity, 0);
+    cartCountEl.textContent = `Your Cart (${totalItems})`;
+
+    // Carbon-neutral delivery text
+    const carbonDiv = document.createElement("div");
+    carbonDiv.classList.add("carbon-delivery");
+    carbonDiv.innerHTML = `
+      <img src="assets/images/icon-carbon-neutral.svg" alt="Carbon Neutral Icon">
+      <span>This is a carbon-neutral delivery</span>
+    `;
+    cartContainer.appendChild(carbonDiv);
+
+    // Total amount
+    const totalDiv = document.createElement("div");
+    totalDiv.classList.add("cart-footer");
+    totalDiv.innerHTML = `<p>Total: <strong>$${total.toFixed(2)}</strong></p>`;
+    cartContainer.appendChild(totalDiv);
+
+    // Confirm Order Button
+    cartContainer.appendChild(confirmOrderBtn);
+  }
+
+  // Add item to cart
+  function addToCart(name, price, img) {
+    const existing = cart.find(i => i.name === name);
+    if (existing) {
+      existing.quantity++;
+    } else {
+      cart.push({ name, price, img, quantity: 1 });
+    }
+    renderCart();
+  }
+
+  // Remove item from cart
+  function removeFromCart(name) {
+    cart = cart.filter(i => i.name !== name);
+    renderCart();
+  }
+
+  // Product card events
+  productCards.forEach(card => {
+    const addBtn = card.querySelector(".cart-button");
+    const quantitySelector = card.querySelector(".quantity-selector");
+    const decreaseBtn = card.querySelector(".decrease");
+    const increaseBtn = card.querySelector(".increase");
+    const quantityDisplay = card.querySelector(".quantity");
+
+    const imgSrc = card.querySelector("img").src;
+    const nameEl = card.querySelector(".item-name, .tertiary-header");
+    const name = nameEl ? nameEl.textContent : "Unknown Item";
+    const price = parseFloat(card.querySelector(".item-price").textContent.replace("$", ""));
+
+    let quantity = 0;
+
+    addBtn.addEventListener("click", () => {
+      addBtn.style.display = "none";
+      quantitySelector.style.display = "flex";
+      quantity = 1;
+      quantityDisplay.textContent = quantity;
+      addToCart(name, price, imgSrc);
+    });
+
+    increaseBtn.addEventListener("click", () => {
+      quantity++;
+      quantityDisplay.textContent = quantity;
+      const existing = cart.find(i => i.name === name);
+      existing.quantity = quantity;
+      renderCart();
+    });
+
+    decreaseBtn.addEventListener("click", () => {
+      if (quantity > 1) {
+        quantity--;
+        quantityDisplay.textContent = quantity;
+        const existing = cart.find(i => i.name === name);
+        existing.quantity = quantity;
+      } else {
+        quantitySelector.style.display = "none";
+        addBtn.style.display = "flex";
+        removeFromCart(name);
+      }
+      renderCart();
+    });
+  });
+
+  // Remove items from sidebar cart
+  cartContainer.addEventListener("click", (e) => {
+    if (e.target.classList.contains("remove-item")) {
+      const name = e.target.dataset.name;
+      removeFromCart(name);
+
+      const card = Array.from(productCards).find(c => {
+        const nameEl = c.querySelector(".item-name, .tertiary-header");
+        return nameEl && nameEl.textContent === name;
+      });
+      if (card) {
+        card.querySelector(".quantity-selector").style.display = "none";
+        card.querySelector(".cart-button").style.display = "flex";
+        card.querySelector(".quantity").textContent = "1";
+      }
+    }
+  });
+
+  // Confirm Order Modal
+  confirmOrderBtn.addEventListener("click", () => {
+    if (cart.length === 0) return;
+
+    confirmItems.innerHTML = "";
+    let total = 0;
+    cart.forEach(item => {
+      const div = document.createElement("div");
+      div.classList.add("confirm-item");
+      div.innerHTML = `
+        <img src="${item.img}" alt="${item.name}" class="confirm-item-img">
+        <div class="confirm-item-details">
+          <span>${item.quantity} × ${item.name}</span>
+          <span>$${(item.price * item.quantity).toFixed(2)}</span>
+        </div>
+      `;
+      confirmItems.appendChild(div);
+      total += item.price * item.quantity;
+    });
+    confirmTotal.textContent = `$${total.toFixed(2)}`;
+    confirmModal.style.display = "flex";
+  });
+
+  // Start new order
+  newOrderBtn.addEventListener("click", () => {
+    confirmModal.style.display = "none";
+    cart = [];
+    renderCart();
+    productCards.forEach(card => {
+      card.querySelector(".quantity-selector").style.display = "none";
+      card.querySelector(".cart-button").style.display = "flex";
+      card.querySelector(".quantity").textContent = "1";
+    });
+  });
+
+  // Initial render
+  renderCart();
+});
+</script>
+
+</body>
+</html>
+
